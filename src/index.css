@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white font-mono text-black antialiased;
+}
+
+.brutal-border {
+  @apply border-2 border-black;
+}
+
+.brutal-btn {
+  @apply brutal-border bg-white px-2 py-1 font-bold uppercase hover:bg-black hover:text-white active:invert;
+}
+
+.brutal-input {
+  @apply brutal-border px-2 py-1 outline-none focus:bg-yellow-50;
+}
+
+.brutal-card {
+  @apply brutal-border bg-white;
+}
+
+/* For overlapping borders */
+.intersect-borders {
+  @apply -ml-[2px] -mt-[2px];
+}
